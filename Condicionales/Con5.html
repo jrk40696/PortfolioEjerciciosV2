@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contador con botón</title>
+</head>
+<body>
+    <h2>Contador</h2>
+    <p>Número actual: <span id="numero">1</span></p>
+    <button onclick="incrementar()">Aumentar número</button>
+    <div id="resultado"></div>
+
+    <script>
+        let num = 1;
+
+        function incrementar() {
+            if (num < 10) {
+                num++;
+                document.getElementById('numero').textContent = num;
+            } else {
+                document.write("¡Número máximo alcanzado!");
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let multiplicacion = function(x,y){
+            return x * y;
+        }
+        let exponente = function (x,y){
+            return Math.pow(x,y);
+        }
+
+        let suma = (x,y) => {
+            return x + y;
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="Multiplicacion" onclick="document.write(`Resultado: ${multiplicacion(4,5)}`)">
+    <br>
+    <input type="button" value="Exponente" onclick="document.write(`Resultado: ${exponente(2,3)}`)">
+    <br>
+    <input type="button" value="Suma" onclick="document.write(`Resultado: ${suma(10,15)}`)">
+</body>
+</html>

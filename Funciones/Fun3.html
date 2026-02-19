@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function suma() {
+            let a = parseInt(document.getElementById("a").value);
+            let b = parseInt(document.getElementById("b").value);
+            return a + b;
+        }
+        function resta(a, b) {
+
+            return a - b;
+        }
+    </script>
+</head>
+
+<body>
+    <input type="text" id="a" placeholder="Numero1">
+    <input type="text" id="b" placeholder="Numero2"> <br>
+    <input type="button" value="Suma" onclick="document.write(`Resultado: ${suma()}`)">
+    <input type="button" value="Resta" onclick="document.write(`Resultado: ${resta(2,3)}`)">
+</body>
+
+</html>

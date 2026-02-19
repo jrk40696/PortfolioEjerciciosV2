@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function CambiaColor(nombreColor){
+            let obj = document.getElementById("informacion");
+            obj.style.color = nombreColor;
+        }
+    </script>
+</head>
+<body>
+    <p id="informacion">Este texto cambiará de color.</p>
+    <button onclick="CambiaColor('red')">Cambiar a rojo</button>
+    <button onclick="CambiaColor('blue')">Cambiar a azul</button>
+</body>
+</html>

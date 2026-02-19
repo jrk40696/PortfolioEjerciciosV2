@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <head>
+        <script>
+            function ProcesaDatos(){
+                let objx = document.getElementById("RangoValor").value;
+                document.getElementById("ValorRango").innerHTML = objx;
+            }
+        </script>
+    </head>
+</head>
+<body>
+    <h3>Enrtada de datos por 'Slide'</h3>
+    <input type="range" id="RangoValor" value="50" onchange="ProcesaDatos()">
+    <p id="resultado"></p>
+</body>
+</html>

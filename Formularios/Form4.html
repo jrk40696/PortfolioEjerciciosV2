@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevar al Cuadrado y Cubo</title>
+</head>
+<body>
+    <h1>Elevar Número al Cuadrado y Cubo</h1>
+    
+    <form id="formulario">
+        <input type="number" id="numero" name="numero" placeholder="Ingrese un numero">
+        <button type="button" onclick="calcular()">Calcular</button>
+    </form>
+    
+    
+        <h3>Resultados:</h3>
+        <div class="resultado-item">
+            <strong>Número elevado al cuadrado:</strong> <span id="cuadrado"></span>
+        </div>
+        <div class="resultado-item">
+            <strong>Número elevado al cubo:</strong> <span id="cubo"></span>
+        </div>
+    
+    
+    <script>
+        function calcular() {
+            const numero = parseInt(document.getElementById('numero').value);
+            
+            const cuadrado = numero * numero;
+            const cubo = numero * numero * numero;
+            
+            document.getElementById('cuadrado').textContent = cuadrado;
+            document.getElementById('cubo').textContent = cubo;
+        }
+    </script>
+</body>
+</html>
